@@ -1,8 +1,7 @@
 # Agua-Alerta
 
 **Link do nosso Vídeo de apresentação**
- https://youtu.be/NpL2eIpCNC0?si=6coE_iRo1AmgagV6
-
+ https://youtu.be/NpL2eIpCNC0?is=cH1ETQW9-mFOpfqB
 **Sobre o Projeto**
 
  O Água Alerta é um projeto criado para ajudar as pessoas a registrar problemas relacionados à água e ao saneamento que fazem parte do dia a dia, como vazamentos, esgoto a céu aberto, água contaminada, falta de água e poluição de rios e córregos.Nossa ideia é desenvolver um sistema simples, onde qualquer pessoa possa registrar uma ocorrência, informar o local, explicar o que está acontecendo e, se quiser, adicionar imagens. A Inteligência Artificial também será utilizada para ajudar a analisar e organizar esses relatos, facilitando a identificação dos problemas e dando mais visibilidade às situações encontradas pela própria comunidade.
